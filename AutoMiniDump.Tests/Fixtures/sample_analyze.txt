@@ -1,0 +1,15 @@
+Microsoft (R) Windows Debugger Version 10.0.22621.1778 AMD64
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+Loading Dump File [C:\Windows\Minidump\sample.dmp]
+...
+
+STACK_TEXT:  
+fffff801`12345678 : nvlddmkm!KeBugCheckEx+0x0
+fffff801`12345679 : dxgkrnl!DxgknlDispatch+0x12
+fffff801`1234567a : watchdog!WdLogEvent5_WdCriticalError+0x1
+
+BUGCHECK_CODE: 0x116
+BUGCHECK_STR: 0x116
+Probably caused by : nvlddmkm.sys ( nvlddmkm+0xabc123 )
+Followup: MachineOwner

@@ -1,0 +1,28 @@
+## Build
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+.vs/
+.idea/
+
+## Publish / lokalne exe
+**/publish/
+AutoMiniDump.exe
+*.dll
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+
+## Test
+TestResults/
+*.trx
+coverage*
+
+## OS
+Thumbs.db
+Desktop.ini
